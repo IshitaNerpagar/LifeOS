@@ -1,0 +1,6 @@
+export { TaskCard, type TaskCardProps } from './TaskCard'
+export { TaskFilters, type TaskFiltersProps } from './TaskFilters'
+export { TaskForm, type TaskFormProps } from './TaskForm'
+export { TaskList, type TaskListProps } from './TaskList'
+export { TasksPage } from './TasksPage'
+export { TaskStatistics, type TaskStatisticsProps } from './TaskStatistics'
